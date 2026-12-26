@@ -58,15 +58,6 @@ Logical AND (both conditions must be true)
 Result: True
 ```
 
-### Understanding Boolean Logic
-
-| Condition A | Condition B | AND (`&&`) | OR (`||`) |
-|---|---|---|---|
-| True | True | True | True |
-| True | False | False | True |
-| False | True | False | True |
-| False | False | False | False |
-
 ### Important Notes
 
 1. `&&` executes the next command only if the previous command succeeds.
